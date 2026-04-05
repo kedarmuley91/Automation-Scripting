@@ -1,0 +1,29 @@
+file_organizer:
+  source_dir: "./downloads_monitored" # Directory to watch
+  categories:
+    Images: [".jpg", ".jpeg", ".png", ".gif", ".bmp"]
+    Videos: [".mp4", ".mkv", ".avi", ".mov"]
+    Documents: [".pdf", ".doc", ".docx", ".txt", ".xlsx", ".csv"]
+    Archives: [".zip", ".tar", ".gz", ".rar"]
+    Audio: [".mp3", ".wav", ".flac"]
+
+web_scraper:
+  output_dir: "./logs/scraper_data"
+  rate_limit_seconds: 2
+  retries: 3
+  timeout: 10
+
+email_automation:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  sender_email: "your_email@gmail.com" # Should be overwritten by env var
+  templates_dir: "./templates"
+
+system_monitor:
+  cpu_threshold_percent: 85
+  memory_threshold_percent: 85
+  disk_threshold_percent: 90
+  check_interval_seconds: 5
+
+task_scheduler:
+  log_level: "INFO"

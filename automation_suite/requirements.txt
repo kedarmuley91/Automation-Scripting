@@ -1,0 +1,7 @@
+watchdog>=4.0.2
+requests==2.31.0
+beautifulsoup4==4.12.3
+psutil==5.9.8
+schedule==1.2.1
+PyYAML==6.0.1
+streamlit>=1.30.0

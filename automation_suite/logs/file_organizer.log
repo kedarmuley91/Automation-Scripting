@@ -1,0 +1,5 @@
+2026-04-05 09:08:25,293 INFO file_organizer : Started monitoring './downloads_monitored'
+2026-04-05 09:09:38,328 INFO file_organizer : Stopped monitoring.
+2026-04-05 09:09:46,391 INFO file_organizer : Started monitoring './downloads_monitored'
+2026-04-05 09:09:52,406 INFO file_organizer : Stopped monitoring.
+2026-04-05 09:18:02,567 INFO file_organizer : Started monitoring './downloads_monitored'
